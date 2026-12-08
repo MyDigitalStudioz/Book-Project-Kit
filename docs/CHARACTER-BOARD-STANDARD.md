@@ -2,6 +2,13 @@
 
 Every cast character in *Harlow's Helping Paws* gets ONE board in this exact format, built from their locked cast portrait. The format is harvested from the best reference boards Jon collected (an animated-3D-style Harlow board, a photoreal Chowder board, a Cash cockatiel board — banked in `cast/board-refs/`) and rebuilt as ours. **The layout is the standard; the art is always our §5 finish** (polished dimensional storybook — never the exemplars' 3D gloss or photoreal).
 
+## CURRENT LOCK (read this first — supersedes the v1 numbers in the Layout section below)
+- **Expressions: 8** (Neutral · Curious · Alert · Relaxed · Happy · Content · + 2 per §34 of the V2 amendment). The v1 Layout list below still says 6 — the V2 amendment governs.
+- **Canonical board file: 1536×1024** (Harlow v2 onward). The v1 composited board was 2800×2100 and is retired.
+- **Layout = the Harlow GRID LOCK** (see below): section positions never move; Harlow's approved board is the layout authority and every gate includes a layout diff against it.
+- **Primary method = ONE-PASS recipe** (Jon's four-reference method); three-pass refinement and governed-parts assembly are the fallbacks.
+- Everything below this box is the standard's history and detail; where an older line conflicts with this box, this box wins.
+
 ## How it's built (why it stays consistent)
 
 - The **panels are generated** off the character's locked cast portrait (identity + finish authority), one strip per section.
@@ -132,3 +139,12 @@ Every book gets **one** background/extras sheet, designed once: a single group p
 - **Every figure carries an ID** in the sheet's recipe — `P` + number for people, `A` + number for animals (the reference-code system, REFERENCE-CODES.md) — with a one-line description and the measured palette. **Scene and spread briefs attach the sheet and cite figures by ID** when populating backgrounds, so every scene's crowd is the same crowd.
 - **Extras are never** named, foregrounded, given a story beat or dialogue, promoted to characters, or given individual art. If an extra ever needs to become a character, that is a **new commission** under the normal cast rules — not a promotion. (The reverse also holds: a character the manuscript NAMES can never be demoted to the sheet — see the named-character census gate, MASTER-PROCESS §10.)
 - **Homing:** the sheet's recipe lives with the character recipes; the plate homes as **ONE showcase card, place-style** (no full-body toggle — the extras are not characters; a wide sheet is **letterboxed on its own wash, never cropped**, so edge figures stay whole). It is **not a cast entry**: no census count, no dashboard character row (an adoption note only), no cast-flipbook page.
+
+## DATED NOTE — "Spice Girls" renamed (2026-11-30, Lois Rev. 4)
+The worked example in CAST TIERS above ("the Spice Girls litter set") predates Rev. 4: the litter is now **the Spicey Girls** (Lois's spelling) and the kitten Hania is now **Cinnamon**. The example's point (a litter is ONE set, one entry) is unchanged; the names in that line are historical.
+
+## CAST PRODUCTION NOTES (added 2026-12-08, kit v1.2.6 — from Marmalade)
+- **Dual-reference governing.** A character with a real likeness photo is governed by BOTH references at once: the photo for identity, and a locked cast portrait from the sister book for finish. The pair nails the cross-book style match in one pass.
+- **Pair differentiation applies across pairs, not just within one.** A new character's default poses are checked against the LEAD's pair before v1 is presented — two characters' pairs must not be pose-copies of each other.
+- **Author-as-cast.** When the family wants the author in the book's world, she gets a cast pair like any real-person extra; her outfit defaults to the story's narrator look when one exists in the placeholder art.
+- **Audit likeness photos BEFORE the first render.** Dirt, specks, and smudges in a source photo become painted "features" if the brief doesn't exclude them; the recipe records what was cleaned (the portrait's own true marks stay).

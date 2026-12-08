@@ -26,3 +26,6 @@ The per-book Muse dashboard, specified from the Harlow's Helping Paws dashboard 
 - **Data fixes ride an idempotent sync:** when a build must correct stored data (a wrong label, a stale note), ship it as a post-submit sync function that changes a row only if it still holds the wrong value, and verify: first run changes N, second run changes 0.
 - **Label matching is fragile:** any code that finds a row by its label text breaks silently when the label changes. Prefer ids; when matching by label, verify the match found a row.
 - **Verify from the data, not the builder's summary:** after every pass, read the dashboard back and check counts and the specific rows the pass touched.
+
+## Live-linked art (added 2026-12-08, kit v1.2.6 — from Marmalade)
+- **Dashboard art is LIVE-linked from the showcase, never bundled.** Bundled copies lag every art swap and need their own re-wire edit; the showcase is the single source of truth for dashboard art from day one. Corollary: showcase art filenames are load-bearing — swap art by replacing bytes under a stable name, and version-stamp the reference when the visual must refresh immediately.

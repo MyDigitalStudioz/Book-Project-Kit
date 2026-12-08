@@ -31,3 +31,6 @@ The Harlow covers started on a trim+bleed canvas (5250×2625) because a cover wa
 
 ## Starter PSDs (Cursor-built, 2026-11-04 — filed with the Harlow Photoshop sources)
 `Cover-Start-HARDCOVER-8.5x8.5.psd` (5700×3075, guides + zones + spine 0.25 centered) · `Cover-Start-SOFTCOVER-8.5x8.5.psd` (5250×2625 at est. spine 0.25). Both: TEMPLATE LINES + ZONES + LABELS locked layers, empty FRONT/BACK/SPINE art layers, RGB @300dpi. Other trim sizes need their own geometry — recompute from the formulas above.
+
+## The no-overlap rule (added 2026-12-08, kit v1.2.6 — from Marmalade)
+A title, panel, or bar NEVER overlaps the main character — least of all the face. If the art has no honest room, the cover gets a designed structure (frame / band / panel layout), not text over art. This is flagged at gate time by the desk, before the owner has to catch it.

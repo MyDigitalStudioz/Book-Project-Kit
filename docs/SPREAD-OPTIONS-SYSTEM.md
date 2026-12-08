@@ -165,3 +165,14 @@ A review card that holds several takes of one slot (an adopted plate, a color al
 - Never use **Needs a fix** for anything but fit (fold, page edge, text band).
 - Never put a Needs a fix card on the showcase.
 - Never delete the old `spreads/p0N` images.
+
+## The BookVizon control + lightbox standard (added 2026-12-08, kit v1.2.6 — from Book 2's V2 port + Marmalade's rebuild)
+The spread-review page IS this system — future books start from it, not from a bespoke deck.
+- **One take selector everywhere:** a compact hug-width pill (steppers + code chip + "n of N") sitting directly under the art it changes, on cards and in the lightbox alike; the chip turns gold on the current (in-book) take. The lightbox take pill steps the open plate through its takes and syncs the card behind it.
+- **Clean art:** no arrows ride the art; guide/seam icon buttons live on the lightbox's top row, not over the image. The lightbox panel order is take pill → caption → walk pill.
+- **The detached-node rule:** any control that rides a rebuilt container is held by direct reference, never re-fetched by id after a replaceChild — and a probe that only exercises the first render does not cover it; E2E flows step past at least one rebuild.
+- **The author's draft art is never a take.** Draft illustrations are reference fuel in their own deck/section only — never a "take" inside a finished-spread card.
+- **Deck captions:** splice caption leads by boundary search, never by full-string match — deck files mix literal em dashes with `&mdash;` entities.
+- **Lead takes are pixel-verified.** A review deck's lead take must be pixel-verified against the book it mirrors; a caption claiming a pick is not proof of display order.
+- **Caption clamp:** long captions clamp to 4 lines with a More/Less toggle (the lightbox caption gets the same treatment, re-fit on caption change) — archival captions stay available but never dominate the page. Tag pills stay SHORT and are allowed to wrap inside their card.
+- **Bookend carding model:** the review page cards the covers and the opening/end pages alongside the spreads. Flyleaves are NEVER carded (quiet pages, not review items). The opening spread cards as OP1 = legal page (left) and OP2 = intro page (right); the end spread as EN1 = author's note (left) and EN2 = end picture (right). Until a book's own pages are built, the sister book's finished pages card as Take 2 models behind the book's own placeholders (Take 1). Front and back covers card as SEPARATE cards (front card / back card), takes paired by number in the captions — Front N was designed with Back N.
